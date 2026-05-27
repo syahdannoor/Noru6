@@ -1,0 +1,65 @@
+{
+  "start_balance": 500000,
+  "end_balance": 7870185155.786178,
+  "total_return_pct": 1573937.0311572354,
+  "total_trades": 298,
+  "wins": 115,
+  "losses": 183,
+  "be": 0,
+  "winrate": 38.59060402684564,
+  "avg_win": 324498244.9646653,
+  "avg_loss": 160915918.11557564,
+  "profit_factor": 1.2672435674748013,
+  "max_drawdown_pct": 75.0,
+  "exit_reasons": {
+    "SL": 257,
+    "trail": 41
+  },
+  "tp_hits": {
+    "TP1": 115,
+    "TP2": 79,
+    "TP3": 6,
+    "Runner": 0
+  },
+  "regime_performance": {
+    "RANGING": {
+      "wins": 5,
+      "losses": 19,
+      "total": 24,
+      "wr": 20.833333333333336
+    },
+    "STRONG_TREND_DOWN": {
+      "wins": 32,
+      "losses": 58,
+      "total": 90,
+      "wr": 35.55555555555556
+    },
+    "STRONG_TREND_UP": {
+      "wins": 30,
+      "losses": 38,
+      "total": 68,
+      "wr": 44.11764705882353
+    },
+    "TREND_DOWN": {
+      "wins": 26,
+      "losses": 39,
+      "total": 65,
+      "wr": 40.0
+    },
+    "TREND_UP": {
+      "wins": 22,
+      "losses": 29,
+      "total": 51,
+      "wr": 43.13725490196079
+    }
+  },
+  "regime_distribution": {
+    "RANGING": 60.153333333333336,
+    "TREND_DOWN": 11.793333333333333,
+    "STRONG_TREND_UP": 10.726666666666667,
+    "TREND_UP": 8.906666666666666,
+    "STRONG_TREND_DOWN": 8.42
+  },
+  "avg_trades_per_day": 1.9072,
+  "final_multiplier": 15740.370311572355
+}

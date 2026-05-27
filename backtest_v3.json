@@ -1,0 +1,50 @@
+{
+  "start_balance": 500000,
+  "end_balance": 258770.91029128397,
+  "total_return_pct": -48.245817941743205,
+  "multiplier": 0.5175418205825679,
+  "total_trades": 8,
+  "wins": 1,
+  "losses": 7,
+  "be": 0,
+  "winrate": 12.5,
+  "avg_win_pct": 2.9889483163421193,
+  "avg_loss_pct": 9.274107142857142,
+  "profit_factor": 0.0460413719663752,
+  "max_drawdown_pct": 48.245817941743205,
+  "exit_reasons": {
+    "SL": 7,
+    "trail": 1
+  },
+  "trades_per_day": 0.0512,
+  "regime_distribution": {
+    "RANGING": 43.906666666666666,
+    "STRONG_TREND_DOWN": 18.52,
+    "STRONG_TREND_UP": 18.193333333333335,
+    "TREND_DOWN": 10.266666666666667,
+    "TREND_UP": 9.113333333333333
+  },
+  "regime_performance": {
+    "STRONG_TREND_DOWN": {
+      "wins": 0,
+      "losses": 2,
+      "total": 2,
+      "wr": 0.0,
+      "net_pnl_pct": -17.0
+    },
+    "TREND_DOWN": {
+      "wins": 1,
+      "losses": 3,
+      "total": 4,
+      "wr": 25.0,
+      "net_pnl_pct": -33.77355168365788
+    },
+    "TREND_UP": {
+      "wins": 0,
+      "losses": 2,
+      "total": 2,
+      "wr": 0.0,
+      "net_pnl_pct": -11.156249999999998
+    }
+  }
+}

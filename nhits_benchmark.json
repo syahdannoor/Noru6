@@ -1,0 +1,319 @@
+{
+  "timestamp": "2026-05-26T18:27:05.718858",
+  "device": "cuda",
+  "total_time_s": 44.9,
+  "results": {
+    "M5": [
+      {
+        "timeframe": "M5",
+        "label": "Baseline",
+        "config": {
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01488,
+        "val_mae": 0.09877,
+        "params": 761016,
+        "time_s": 2.4,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "MLP [128,128]",
+        "config": {
+          "mlp_units": [
+            128,
+            128
+          ],
+          "timeframe": "M5"
+        },
+        "val_loss": 0.0106,
+        "val_mae": 0.08127,
+        "params": 370104,
+        "time_s": 1.6,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "MLP [512,256]",
+        "config": {
+          "mlp_units": [
+            512,
+            256
+          ],
+          "timeframe": "M5"
+        },
+        "val_loss": 0.00884,
+        "val_mae": 0.08107,
+        "params": 1065912,
+        "time_s": 1.8,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "MLP [512,512]",
+        "config": {
+          "mlp_units": [
+            512,
+            512
+          ],
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01188,
+        "val_mae": 0.0978,
+        "params": 1837752,
+        "time_s": 1.2,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "MLP [1024,512]",
+        "config": {
+          "mlp_units": [
+            1024,
+            512
+          ],
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01136,
+        "val_mae": 0.11377,
+        "params": 2840760,
+        "time_s": 1.2,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "LR 0.0005",
+        "config": {
+          "learning_rate": 0.0005,
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01078,
+        "val_mae": 0.09112,
+        "params": 761016,
+        "time_s": 1.5,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "LR 0.0003",
+        "config": {
+          "learning_rate": 0.0003,
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01897,
+        "val_mae": 0.11634,
+        "params": 761016,
+        "time_s": 1.2,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "Stacks 2",
+        "config": {
+          "n_stacks": 2,
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01306,
+        "val_mae": 0.0888,
+        "params": 549504,
+        "time_s": 0.8,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "Stacks 4",
+        "config": {
+          "n_stacks": 4,
+          "timeframe": "M5"
+        },
+        "val_loss": 0.00875,
+        "val_mae": 0.07428,
+        "params": 1072788,
+        "time_s": 1.9,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "Batch 32",
+        "config": {
+          "batch_size": 32,
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01062,
+        "val_mae": 0.0855,
+        "params": 761016,
+        "time_s": 2.2,
+        "ready": true
+      },
+      {
+        "timeframe": "M5",
+        "label": "Batch 128",
+        "config": {
+          "batch_size": 128,
+          "timeframe": "M5"
+        },
+        "val_loss": 0.01325,
+        "val_mae": 0.08699,
+        "params": 761016,
+        "time_s": 1.0,
+        "ready": true
+      }
+    ],
+    "M3": [
+      {
+        "timeframe": "M3",
+        "label": "Baseline",
+        "config": {
+          "timeframe": "M3"
+        },
+        "val_loss": 0.00877,
+        "val_mae": 0.06556,
+        "params": 1186024,
+        "time_s": 3.2,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "MLP [128,128]",
+        "config": {
+          "mlp_units": [
+            128,
+            128
+          ],
+          "timeframe": "M3"
+        },
+        "val_loss": 0.01207,
+        "val_mae": 0.0801,
+        "params": 587880,
+        "time_s": 2.9,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "MLP [512,256]",
+        "config": {
+          "mlp_units": [
+            512,
+            256
+          ],
+          "timeframe": "M3"
+        },
+        "val_loss": 0.01507,
+        "val_mae": 0.09103,
+        "params": 1499880,
+        "time_s": 1.6,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "MLP [512,512]",
+        "config": {
+          "mlp_units": [
+            512,
+            512
+          ],
+          "timeframe": "M3"
+        },
+        "val_loss": 0.01311,
+        "val_mae": 0.0809,
+        "params": 2677224,
+        "time_s": 2.4,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "MLP [1024,512]",
+        "config": {
+          "mlp_units": [
+            1024,
+            512
+          ],
+          "timeframe": "M3"
+        },
+        "val_loss": 0.01149,
+        "val_mae": 0.08327,
+        "params": 3698152,
+        "time_s": 3.0,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "LR 0.0005",
+        "config": {
+          "learning_rate": 0.0005,
+          "timeframe": "M3"
+        },
+        "val_loss": 0.01663,
+        "val_mae": 0.09361,
+        "params": 1186024,
+        "time_s": 2.0,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "LR 0.0003",
+        "config": {
+          "learning_rate": 0.0003,
+          "timeframe": "M3"
+        },
+        "val_loss": 0.0118,
+        "val_mae": 0.07949,
+        "params": 1186024,
+        "time_s": 3.2,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "Stacks 2",
+        "config": {
+          "n_stacks": 2,
+          "timeframe": "M3"
+        },
+        "val_loss": 0.01057,
+        "val_mae": 0.07275,
+        "params": 830876,
+        "time_s": 2.2,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "Stacks 4",
+        "config": {
+          "n_stacks": 4,
+          "timeframe": "M3"
+        },
+        "val_loss": 0.00787,
+        "val_mae": 0.06448,
+        "params": 1892712,
+        "time_s": 4.3,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "Batch 32",
+        "config": {
+          "batch_size": 32,
+          "timeframe": "M3"
+        },
+        "val_loss": 0.02267,
+        "val_mae": 0.11772,
+        "params": 1186024,
+        "time_s": 1.6,
+        "ready": true
+      },
+      {
+        "timeframe": "M3",
+        "label": "Batch 128",
+        "config": {
+          "batch_size": 128,
+          "timeframe": "M3"
+        },
+        "val_loss": 0.02032,
+        "val_mae": 0.09032,
+        "params": 1186024,
+        "time_s": 1.8,
+        "ready": true
+      }
+    ]
+  }
+}

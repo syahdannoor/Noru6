@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Backup files
+*.backup
+*.bak
+*.bak2
+*.bak3
+*.before_edit
+*.backup2
+
+# Model weights (large binaries, can re-download)
+*.pth
+*.weights.h5
+*.h5
+
+# Logs
+logs/
+*.log
+*.jsonl
+
+# PID files
+.noru.pid
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Hermes
+hermes_*.md
+cron_output/

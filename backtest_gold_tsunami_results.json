@@ -1,0 +1,45 @@
+{
+  "start_balance": 500000,
+  "end_balance": 149837.85066831904,
+  "total_return_pct": -70.03242986633619,
+  "total_trades": 2,
+  "win_count": 1,
+  "loss_count": 1,
+  "be_count": 0,
+  "winrate": 50.0,
+  "avg_win": 7712.661350205508,
+  "avg_loss": 357874.81068188645,
+  "profit_factor": 0.021551283074408005,
+  "max_drawdown_pct": 76.77479430526765,
+  "expectancy": -175081.07466584048,
+  "regime_distribution": {
+    "RANGING": 92.46,
+    "TREND_DOWN": 2.0866666666666664,
+    "BREAKOUT_DOWN": 0.08,
+    "TREND_UP": 1.6400000000000001,
+    "BREAKOUT_UP": 0.19333333333333333,
+    "STRONG_TREND_UP": 1.6400000000000001,
+    "STRONG_TREND_DOWN": 1.3733333333333333,
+    "SQUEEZE": 0.5266666666666667
+  },
+  "regime_performance": {
+    "STRONG_TREND_UP": {
+      "wins": 1,
+      "losses": 0,
+      "total": 1
+    },
+    "STRONG_TREND_DOWN": {
+      "wins": 0,
+      "losses": 1,
+      "total": 1
+    }
+  },
+  "tp_hits": {
+    "TP1": 1,
+    "TP2": 0,
+    "TP3": 0,
+    "Runner": 0,
+    "SL": 1
+  },
+  "avg_trades_per_day": 0.0128
+}
